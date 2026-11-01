@@ -1,7 +1,6 @@
 ---
-# TODO: check all
 slug: sour-fermented-navy
-lastUpdated: 
+lastUpdated: 2026-12-13
 bean: navy
 flavour: sour
 form: fermented
@@ -14,37 +13,37 @@ dish: Navy beans in mustard pickle with cider vinegar.
 friendlyBeans: [cannellini, kidney]
 friendlyForm: dried
 seasonalFortune: "A season of mustard pickle and kept accounts: nothing enters the jar unmeasured or unrecorded."
-fortuneMost: A clear conscience can cost other people their afternoon.
-fortuneHigh: Declare the part that counts against you.
-fortuneMid: The harvester ant takes nothing for itself on the way home.
-fortuneLow: Good luck doesn't owe anybody an explanation.
-fortuneLeast: Finding it and earning it spend the same.
+fortuneMost: Clearing your conscience can be a cost to others.
+fortuneHigh: Do not waver on your values – let them guide you.
+fortuneMid: The harvester ant takes nothing for itself – everything is in service of the colony.
+fortuneLow: Not every decision needs to be a reflection of your character.
+fortuneLeast: Being flexible with your values can be an opportunity for growth.
 facetMostTitle: The Beancible
-facetMost: It's your friend's wedding and you're her witness. The registrar slides the certificate and a pen across. Further up the form, her mother's occupation is the job she did before she retrained — he says nobody ever reads that line. The guests and the photographer are outside waiting.
-facetMostAction: You put the pen down and ask him to type it again.
+facetMost: Your friend's visa application needs a letter from you, and her lawyer has drafted it. It says you've known her five years, which is a few months more than is true. Any change misses today's deadline.
+facetMostAction: You ask him to fix it before you sign.
 facetHighTitle: The Loneliness of the Long Distance Bean
-facetHigh: You've come third in the half marathon and the medal is already around your neck. By the reservoir the tape marking the corner was down and you ran across the grass — a few strides, no marshal on the bend, nobody behind you. That place is an entry to the championship.
-facetHighAction: You find the race director and tell him about the corner.
+facetHigh: You're playing the final of your tennis club's tournament, calling your own lines. On match point you called your opponent's shot out, but thinking about it, it clipped the line. He's walking up to shake hands.
+facetHighAction: You tell him the ball was in.
 facetMidTitle: Bicycle Beans
-facetMid: A man has come two hours on the train for your bike and he's counting the cash out on the pavement. He's been over the gears and the brakes. He hasn't found the hairline crack in the frame — the shop said a weld would cost more than the bike is worth.
-facetMidAction: You tell him about the crack before he hands the money over.
+facetMid: You're picking your bike up from a service. The mechanic rings up the brakes but forgets the new chain he fitted, and the total is a lot less than you'd braced for. There's a queue behind you.
+facetMidAction: You ask whether the chain's on there.
 facetLowTitle: A Hard Day's Bean
-facetLow: A sold-out show, and the woman on the door reads a name off the guest list that's nearly yours and isn't. She's crossed it off and is pointing at the side door, where the support band are eating off paper plates in the corridor. Whoever that name belongs to gets turned away when they arrive.
-facetLowAction: You go through the side door and take a plate.
+facetLow: You're at a sold-out gig in a black T-shirt, and a security guard takes you for one of the crew. He lifts the rope to the side of the stage, where you could watch the band from the wings. If anyone checks, he's the one in trouble.
+facetLowAction: You duck under the rope.
 facetLeastTitle: Beanopoly
-facetLeast: You're the last viewing on a flat you want, and everyone else's applications are stacked on the counter. While the agent measures up in the bedroom, you see a letter from the landlord on the windowsill, his mobile number at the top. Going direct means the agent loses his fee and none of those applications get read.
-facetLeastAction: You photograph the number and ring the landlord from the pavement.
-question: You're clearing your grandmother's house. In a drawer under the stairs is the ring she wore every day — not on the solicitor's list, and your cousins have never seen it. The division is already done. You...
-answerMost: ring the cousins one by one and start the division again
-answerHigh: tell the cousins about the drawer and add the ring to the division
-answerMid: mention it to the cousin talking to the solicitor
-answerLow: put it in your pocket
-answerLeast: have it valued and sell it
+facetLeast: You're selling your old phone to a stranger in a café, and he's counting out the cash. The battery dies by mid-afternoon, which he'd never find out from a quick look. He asks if there's anything wrong with it.
+facetLeastAction: You tell him it's been fine.
+question: It's a hot afternoon at a pick-your-own strawberry farm, and you've eaten a fair few straight off the plants. At the till you mention it, and the woman waves it off – everyone does. You...
+answerMost: insist she weigh a handful so you can pay for them properly
+answerHigh: put what they'd have cost in the tip jar
+answerMid: buy an extra punnet to even it out
+answerLow: thank her and pay for your punnets
+answerLeast: fill your pockets with a few more on the way out
 rorschachMost: a wax seal
 rorschachHigh: a magnifying glass
 rorschachMid: a scrubbing brush
 rorschachLow: a rotten apple
-rorschachLeast: a vulture
+rorschachLeast: a hunched vulture
 ---
 
 Pickled Navy Beans are the Bean Zodiac's most scrupulous. They declare the small thing nobody would ever have checked, and sleep well for it. The scruples can bog down a decision that wanted making. Taking the easy advantage once, quietly, is not a thing they will do.

@@ -1,7 +1,6 @@
 ---
-# TODO: check all
 slug: spicy-smoked-kidney
-lastUpdated:
+lastUpdated: 2026-12-13
 bean: kidney
 flavour: spicy
 form: smoked
@@ -14,37 +13,37 @@ dish: Kidney beans smoked with chipotle, molasses, and onion.
 friendlyBeans: [navy, mung]
 friendlyForm: boiled
 seasonalFortune: "A season of molasses and total appetite — the smoke takes the whole house, then the street."
-fortuneMost: Swallow something whole and you'll never get to taste it.
-fortuneHigh: A desert locust eats its own weight every day, then flies on for more.
-fortuneMid: There's no harm in loving something more than is sensible.
-fortuneLow: A hobby is allowed to stay a hobby.
-fortuneLeast: A spoonful is enough to know the pot is good.
+fortuneMost: Food swallowed whole does not get tasted.
+fortuneHigh: The desert locust eats and eats and eats...
+fortuneMid: Love it more than sensible, because love isn't sensible.
+fortuneLow: Hobbies are meant to be light – free of expectation.
+fortuneLeast: Allow yourself to be half-in, half-out.
 facetMostTitle: The Beanunger
-facetMost: You and your girlfriend have been together since spring, and she's just been offered a winter at a research base in Antarctica, with no flights in or out until it's over. You have a job you love and a flat you spent years finding. The base is still hiring for its kitchen.
-facetMostAction: You apply for the kitchen job.
+facetMost: You've been seeing someone for two months, and they're about to spend a fortnight in Greece with their friends from university. On the phone they mention the second week is on a quieter island. Nobody has asked you along.
+facetMostAction: You book a flight out for the second week.
 facetHighTitle: Addicted to Bean
-facetHigh: In January you bought a secondhand guitar, and you've played it every night since. Your friends are booking a week in Portugal this summer and need your share of the villa. It's the same money as the guitar in the music shop window, the one you keep going in to play.
-facetHighAction: You buy the guitar from the window.
+facetHigh: A band you found – and immediately loved – this spring played your city last month, and you were right at the front. Their next show is three hours away on a weeknight, and it would take your last day of holiday.
+facetHighAction: You buy a ticket for that one too.
 facetMidTitle: Can't Get Enough Bean
-facetMid: It's your cousin's wedding, and the best man is getting up to make his speech. Your football team can win the league with their last game of the season, and it's into its final minutes.
-facetMidAction: You check the score on your phone under the table.
+facetMid: It's past midnight and you're near the end of a novel you started only two days ago. You're up for work at seven.
+facetMidAction: You read until you've finished it.
 facetLowTitle: The Big Beanowski
-facetLow: A friend has started a team for the Tuesday night bowling league, and he needs five players to enter. You've enjoyed the few times you've been with them. He's already had a shirt printed with your name on the back.
-facetLowAction: You tell him you'll come when you can.
+facetLow: Your best friend from university has just moved overseas. On your first video call they suggest calling every Sunday, so the two of you don't drift apart.
+facetLowAction: You suggest once a fortnight instead.
 facetLeastTitle: No Beans Attached
-facetLeast: You've been seeing one of the stagehands at the theatre for a few months, on and off. Tonight he's snuck you up into the fly gallery to watch the show from above, among the ropes and counterweights. Between cues he whispers that he'd like to make it a proper thing.
-facetLeastAction: You tell him you like things the way they are.
-question: You get home late from a first date that went better than you'd hoped. It turned out you've both always wanted to see Japan. You...
-answerMost: start looking at flights to Japan
-answerHigh: lie awake replaying every minute of it
-answerMid: text them to ask when you can see them again
-answerLow: leave texting them until the morning
-answerLeast: go to sleep and let them text first
+facetLeast: The person you've been seeing on and off the last year runs the planetarium shows. Tonight, after closing, they've put the whole night sky up just for you. Lying under it, they ask if you want to make it a proper relationship.
+facetLeastAction: You tell them you're happy as you are.
+question: A friend brought you along to their salsa class as a one-off, and you've loved every minute. The teacher is packing up the speaker, next to a pile of leaflets for next term. You...
+answerMost: ask the teacher how you'd train to teach it
+answerHigh: buy proper dance shoes on the way home
+answerMid: book the next class before you leave
+answerLow: take a leaflet for next term
+answerLeast: tell your friend it was a fun one-off
 rorschachMost: a sea monster
-rorschachHigh: a digger
-rorschachMid: an open lunchbox
+rorschachHigh: locusts
+rorschachMid: a spilling fruit bowl
 rorschachLow: a nibbled biscuit
-rorschachLeast: a deckchair
+rorschachLeast: an unplugged device
 ---
 
 Chipotle Kidney Beans are the Bean Zodiac's most consuming. What they love they love completely, and being loved by one takes up the whole room. Occasionally there is no air left in it. Caring about something casually is not a dial they have got.

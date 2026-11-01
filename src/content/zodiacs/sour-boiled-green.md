@@ -1,7 +1,6 @@
 ---
-# TODO: check all
 slug: sour-boiled-green
-lastUpdated: 
+lastUpdated: 2026-12-13
 bean: green
 flavour: sour
 form: boiled
@@ -14,32 +13,32 @@ dish: Green beans boiled and dressed hot with vinegar and shallot.
 friendlyBeans: [fava, chickpea]
 friendlyForm: fried
 seasonalFortune: "A season of hot vinegar and shallot — it gets everybody up on their feet, and it doesn't ask whether they wanted to be."
-fortuneMost: Nag them out the door and they'll drag their feet the whole way.
+fortuneMost: There's a fine line between rallying and nagging.
 fortuneHigh: Rally the troops!
-fortuneMid: The wildebeest herd waits at the river until one of them jumps in.
-fortuneLow: You don't have to be the one who gets things going.
-fortuneLeast: Sit back down. Nobody needs to go anywhere.
+fortuneMid: The wildebeest herd waits at the river until one of them jumps in. Be like that one.
+fortuneLow: Someone else will take care of it.
+fortuneLeast: Sit back down. Nobody needs to do anything.
 facetMostTitle: Full Metal Beanet
-facetMost: You've talked three friends into a swim in the lake before breakfast on a camping trip. At six it's cold and grey, and all three call out from their tents that they've changed their minds.
-facetMostAction: You unzip their tents and keep clapping and shouting until all three are out.
+facetMost: You're on a friend's birthday weekend away, and you've booked everyone a boat trip around the bay. It's drizzling, and the birthday friend says she'd honestly rather stay in and play games together. The others agree.
+facetMostAction: You insist on the boat trip.
 facetHighTitle: The Bean Must Go On
-facetHigh: The minibus taking the guests back to the hotel after a friend's wedding stalls on a country road, and the driver says it'll start if it gets a push. Everyone stays in their seats in their suits and heels, waiting for somebody else to move.
-facetHighAction: You stand up and tell them all to get out and push.
+facetHigh: At a friend's wedding, the power in the barn cuts out in the middle of the dancing. It's only nine. The band can't play, and the guests are standing in the dark.
+facetHighAction: You tell everyone to turn their phone torches on, fashion a speaker out of glasses, and get people back on the dance floor.
 facetMidTitle: Cool Beanings
-facetMid: It snowed overnight for the first time in years, and your housemates are watching it through the window from under a blanket. It'll be slush by lunchtime, and there's a decent hill in the park.
-facetMidAction: You hold up two baking trays and ask who's coming to the hill.
+facetMid: Your netball team hasn't won a game all season. Before the last match nobody in the changing room is talking, and two of them are saying they won't sign up next year.
+facetMidAction: You tell them the next one is definitely the one we win.
 facetLowTitle: Withbean and I
-facetLow: On the overnight ferry, the captain announces that the northern lights are out and can be seen from the top deck. The friends you're travelling with look up from their card game in the bar, say it'll be freezing up there, and deal another hand.
-facetLowAction: You leave them to it and go up on your own.
+facetLow: You and your housemate are both out of work. It's eleven in the morning, you're on the sofa in your pyjamas watching TV, and your housemate says you should probably get dressed and start on applications.
+facetLowAction: You ignore him.
 facetLeastTitle: The Last Bean Show
-facetLeast: It's the last night of the only cinema in your town, and there's a handful of you in there. On the way out the owner says there's still time to save it, if somebody would get the town behind it.
-facetLeastAction: You tell him it had a good run.
-question: Your team is a few goals down at half-time and everyone's gone quiet. What do you say?
-answerMost: a speech, then another for whoever wasn't listening
-answerHigh: '"We can still win this — come on!"'
-answerMid: '"Let''s just get the next goal"'
-answerLow: '"Never mind, it''s only a game"'
-answerLeast: nothing — half-time is for sitting down
+facetLeast: After fifty years of operation, your town's only cinema announces it will close down next month. Profitability issues, supposedly. A friend suggests crowdfunding, as you've all had good memories there over the years.
+facetLeastAction: You tell your friend it's had a good run.
+question: You want the yearly trip with your university friends to happen again. The group chat has gone quiet since someone asked about dates three weeks ago. You...
+answerMost: message each of them separately until they've all said yes
+answerHigh: post a cottage and some dates, and tell everyone to book
+answerMid: 'post "still up for it this year?"'
+answerLow: wait for somebody else to bring it up
+answerLeast: suggest giving it a miss this year
 rorschachMost: a drill sergeant
 rorschachHigh: a jack-in-the-box
 rorschachMid: a rain cloud

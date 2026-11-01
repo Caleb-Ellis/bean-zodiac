@@ -33,9 +33,9 @@ facetLowAction: You surface from it two hours later than you thought it was, tea
 facetLeastTitle: Inspector Jacques Beanseau
 facetLeast: The dinner you've hosted was delicious, games were fun, and now you're all sitting around the table chatting. There's a couple of quick yawns.
 facetLeastAction: You keep refilling glasses and start telling another story.
-question: You don't usually mind a bit of lateness, but when your friend showed up a few minutes late you snapped at them. Alone later, you...
-answerMost: analyse the chain of events that turned you into the person who snapped
-answerHigh: uncover the real reason you snapped, which wasn't the lateness
+question: You don't usually mind a bit of lateness, but when your friend showed up a few minutes late you snapped at them. Alone later that day, you...
+answerMost: analyse what could have led to you snapping, and start questioning your identity
+answerHigh: eventually uncover the real reason you snapped
 answerMid: figure you were just tired
 answerLow: decide they deserved it for rudely keeping you waiting
 answerLeast: don't give it another thought

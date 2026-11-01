@@ -1,7 +1,6 @@
 ---
-# TODO: check all
 slug: sweet-smoked-black
-lastUpdated: 
+lastUpdated: 2026-12-13
 bean: black
 flavour: sweet
 form: smoked
@@ -14,37 +13,37 @@ dish: Smoked black beans in sweet molasses barbecue sauce.
 friendlyBeans: [cannellini, mung]
 friendlyForm: fermented
 seasonalFortune: "A season of molasses and slow smoke — the year takes everybody at their word, and finds out late what that cost."
-fortuneMost: Excuse it well enough and it will happen again.
-fortuneHigh: A greylag leads away every gosling that follows her, hers or not.
-fortuneMid: Ask how their week's gone before you make up your mind.
-fortuneLow: Some people do mean it exactly how it sounded.
-fortuneLeast: The thicker the sauce, the worse the cut underneath.
+fortuneMost: Excuse it now and it will happen again.
+fortuneHigh: A greylag gosling trusts the first face it sees.
+fortuneMid: Ask about their week before you make up your mind.
+fortuneLow: Some people mean it exactly how it sounded.
+fortuneLeast: The thicker the sauce, the worse the cut.
 facetMostTitle: Witness for the Beansecution
-facetMost: Your flatmate clipped a parked car pulling out of the pool car park, hard enough to crack its light, and drove home saying she never felt it. The owner took her plate, and you were in the passenger seat. At the front desk of the police station the officer asks whether she knew she'd hit it.
-facetMostAction: You tell him there was no way she could have known.
+facetMost: Twice this evening your friend's boyfriend has told her to stop talking. In the taxi home, she asks if you think he's been a bit much lately.
+facetMostAction: You tell her he's probably just stressed.
 facetHighTitle: The Shawshank Beandemption
-facetHigh: The studio day your band booked for Saturday is paid for either way, and the guitarist hasn't been to the last two rehearsals or answered anybody since a one-line apology a fortnight ago. The drummer has found someone who'll cover it and wants to ring him tonight.
-facetHighAction: You tell them the guitarist is playing it.
+facetHigh: Your bike's been taken from the hallway of your building. The CCTV shows someone in a grey hoodie, like the one the teenager on the ground floor wears every day, and the neighbours have all decided it was him.
+facetHighAction: You tell them it could have been anyone in a grey hoodie.
 facetMidTitle: Mean Beans
-facetMid: Somebody in your running club's group chat has written a message about the woman who organises the routes that reads as a dig, and three people have come in on top of it. He's the one who always waits at the back for the slowest.
-facetMidAction: You say in the chat that you don't think he meant it that way.
+facetMid: Your new upstairs neighbour has played music past midnight all week. You've met her once, on the stairs, and she was lovely. The landlord's number is on the noticeboard by the door.
+facetMidAction: You leave her a note saying the floor's thinner than she'd think.
 facetLowTitle: The Bean Files
-facetLow: You take the intake shift at an animal rescue, in the room behind the desk with the scales and the record cards. A man brings in a lurcher with a healed-over break in one leg and says he found it on the towpath that morning. The dog goes to him when he moves.
-facetLowAction: You write down that he says he found it.
+facetLow: At an antiques fair, the stallholder from the next pitch leans over and tells you the lamp you're holding is a reproduction, nowhere near worth its price. He's been eyeing it all morning.
+facetLowAction: You buy it anyway.
 facetLeastTitle: He's Just Not That Into Beans
-facetLeast: First properly warm day of the year, and you and your sister are drying off on the grass at the lido. Half her things are still at the flat she shared with her ex, and he's offered to drive them up to her over a weekend. She's touched by it, and asks what you think.
-facetLeastAction: You tell her he wants back in.
-question: You're nearly at the deposit on the flat you rent, except for the piece of it you lent a friend last year. Driving back from your parents', your sister shows you his photos from a fortnight abroad. You...
-answerMost: tell your sister somebody else must have paid for it
-answerHigh: message him about the trip and ask how he's doing
+facetLeast: On a film set where you're an extra, the lead actor spends every break chatting with the extras. A crew filming the making-of follows him all day. The woman next to you says how down to earth he is.
+facetLeastAction: You tell her he's only chatting for the camera.
+question: You're saving for a deposit, and a friend still owes you the money you lent him last spring. Your sister shows you his photos from two weeks in Greece. You...
+answerMost: tell your sister someone else must have paid for it
+answerHigh: message him to ask how the trip was
 answerMid: ask him when the money could start coming back
-answerLow: ask him how the trip was paid for
+answerLow: ask him how he paid for the trip
 answerLeast: tell him the photos are why you want it back now
-rorschachMost: a pirate island
-rorschachHigh: a mother hen
-rorschachMid: a donkey
-rorschachLow: a vulture
-rorschachLeast: a miser
+rorschachMost: a pirate's island
+rorschachHigh: a mythical creature
+rorschachMid: a flock of birds
+rorschachLow: something spilled
+rorschachLeast: an ancient curse
 ---
 
 Barbecued Black Beans are the Bean Zodiac's most charitable. The woman who was short with you both at the counter gets an explanation on the walk home, and you believe it. Somewhere in there, reading a person kindly turns into covering for them. Thinking the worst of someone and being right about it is a satisfaction they'll never have.

@@ -15,8 +15,8 @@ friendlyForm: roasted
 seasonalFortune: "A season of piloncillo and cinnamon — every dulce carries a version of the same story."
 fortuneMost: Each telling adds a little more sugar, until it tastes of nothing else.
 fortuneHigh: Tell it while the people in it are still here.
-fortuneMid: The thunderbird is known by the storms, not by anyone who saw it.
-fortuneLow: Put the camera down and be in it.
+fortuneMid: Legend has it that the beating of a thunderbird's massive wings causes storms. So we should aim to stay on its good side.
+fortuneLow: Put the camera down and be present.
 fortuneLeast: The sweet gets eaten; nobody keeps the wrapper.
 facetMostTitle: The Bean Who Shot Liberty Valance
 facetMost: The near-miss on the mountain road has been retold a hundred times, and by now the cliff face is twice as high, and the oncoming car is twice as wide. Your cousin, who was actually driving, is at the table.

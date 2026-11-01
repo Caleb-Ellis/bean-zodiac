@@ -1,7 +1,6 @@
 ---
-# TODO: check all
 slug: sweet-smoked-navy
-lastUpdated:
+lastUpdated: 2026-12-13
 bean: navy
 flavour: sweet
 form: smoked
@@ -19,32 +18,32 @@ fortuneHigh: Stay for one more.
 fortuneMid: The best conversations happen with coats already on.
 fortuneLow: It's alright to be the first to leave.
 fortuneLeast: A clean break can be kinder than a long goodbye.
-facetMostTitle: The Beancredible Mr. Limpet
-facetMost: Your ex's family rent the same lake house every August, and you've gone every summer since the two of you met. You split up in the spring. Now their mother has messaged to say your old room is free if you want it, and that your ex is bringing someone new.
+facetMostTitle: The Incredible Mr. Beanpet
+facetMost: Since you met, you've spent every August at your ex's family's lake house. You split up in the spring, and now their mother says your old room's free if you want it. Your ex is bringing someone new.
 facetMostAction: You tell her you'll be there.
 facetHighTitle: Beanlejuice
 facetHigh: Your parents have sold the house you grew up in, and the moving van has just pulled away. They're waiting in the car with the engine running, and the new owners are due any minute.
-facetHighAction: You go back inside for one more walk through every room.
+facetHighAction: You go back in for one last walk through every room.
 facetMidTitle: Before Beanrise
-facetMid: On the sleeper train, you've spent the evening in the dining car with a couple going on to the coast, trading stories over a bottle of wine. The train pulls into your stop, and an announcement says it waits here a few minutes.
-facetMidAction: You stay at the table until the conductor comes to fetch you.
+facetMid: On the sleeper train, you've spent the evening in the dining car sharing a bottle of wine with a couple. Your stop is coming up soon, and your bag is still in your cabin two carriages down.
+facetMidAction: You get their contact details before you go.
 facetLowTitle: The Beanishing
-facetLow: A friend's band let you sit in on their session at a proper recording studio, and you've watched from behind the glass all evening while they finished the song. Now they're ordering pizza to listen back to it with the engineer, and they ask what you want on yours.
+facetLow: A friend's band let you watch their recording session from behind the glass all evening. The session runs late into the night, and they're ordering pizza to listen back to it. They ask what you want on yours.
 facetLowAction: You say goodnight and head home.
-facetLeastTitle: Gone with the Bean
-facetLeast: It's the last night of the grape harvest, and the pickers you've worked beside all autumn are eating at a long table between the vines. A notebook is going around for everyone's number, so you can all meet up next year. Your bus leaves at dawn.
+facetLeastTitle: Bean with the Wind
+facetLeast: The fruit pickers you've worked beside all autumn are having a last dinner between the vines, and a notebook is going round for everyone's number. You got on with everyone well enough.
 facetLeastAction: You pass the notebook on without writing in it.
-question: How do you leave a party that's winding down?
-answerMost: still on the host's sofa at breakfast
-answerHigh: last out, after one more drink with the host
-answerMid: slowly, with a goodbye to everyone on the way out
-answerLow: with a quick wave to whoever's nearest
-answerLeast: without a word to anyone
-rorschachMost: a koala
-rorschachHigh: a honey pot
-rorschachMid: a coffee stain
-rorschachLow: a melted snowman
-rorschachLeast: a Cheshire cat
+question: After four years, you've moved out of the flat you shared with two friends and into a place of your own. The flat's group chat is still going. You...
+answerMost: keep your old key and let yourself in every so often
+answerHigh: come back round for dinner most weeks
+answerMid: keep chatting in the group chat
+answerLow: meet them in town, never back at the flat
+answerLeast: leave the group chat the day you hand back your key
+rorschachMost: an ensnared creature
+rorschachHigh: a sea anemone
+rorschachMid: a smouldering cauldron
+rorschachLow: a fallen snowman
+rorschachLeast: a puff of smoke
 ---
 
 Barbecued Navy Beans are the Bean Zodiac's most lingering. Long after they have left the job or the town, people are still repeating what they said. Sometimes they stay in a place past when they should. Leaving cleanly, without a trace, they have never done.

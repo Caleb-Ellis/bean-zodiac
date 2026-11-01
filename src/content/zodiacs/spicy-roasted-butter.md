@@ -1,50 +1,49 @@
 ---
-# TODO: check all
 slug: spicy-roasted-butter
-lastUpdated:
+lastUpdated: 2026-12-13
 bean: butter
 flavour: spicy
 form: roasted
-trait: bacchanalian
-excess: dissolute
+trait: hard-partying
+excess: debauched
 inverse: puritanical
-quote: The road of bean leads to the palace of wisdom.
+quote: The bean of excess leads to the palace of wisdom.
 creature: waxwing
 dish: Butter beans roasted in piri-piri oil with red pepper and bay.
 friendlyBeans: [adzuki, chickpea]
 friendlyForm: fried
 seasonalFortune: "A season of piri-piri oil and loosened belts: the tray is scraped clean and nobody's going home."
-fortuneMost: Waxwings gorge on fermented rowan berries until they can't fly straight.
-fortuneHigh: Turn the music up!
-fortuneMid: Stay for one more song.
+fortuneMost: Waxwings that gorge on fermented rowan berries cannot fly straight.
+fortuneHigh: Turn up the music! And silence the doubt.
+fortuneMid: Don't stop now!
 fortuneLow: Keep a clear head.
-fortuneLeast: Nobody ever woke up regretting an early night.
-facetMostTitle: The Wolf of Wall Bean
-facetMost: It's six in the morning, you've been out two nights straight, and you're at an after-party in a stranger's flat. Your flatmate is getting a taxi home and asks if you're coming. Somebody says there's a party on a boat that starts at nine and runs all day. Your new job starts first thing tomorrow.
+fortuneLeast: Maybe have an early night tonight.
+facetMostTitle: The Wolf of Bean Street
+facetMost: It's six in the morning after two nights out, and you're at an after-party in a stranger's flat. Your flatmate's getting a taxi home. Somebody says there's a party on a boat today.
 facetMostAction: You go to the boat party.
 facetHighTitle: A Bean in Provence
-facetHigh: You've spent a week helping a friend's family bring in the grape harvest in Provence. On the last night they tip the final load into an old wooden vat, and everyone's climbing in barefoot to tread it, stained to the knees and passing a bottle round. A few of the older ones are watching from the benches.
-facetHighAction: You climb into the vat.
-facetMidTitle: Beancing Queen
-facetMid: Your friend's leaving dinner is at a Greek restaurant, and the owner has pushed two tables back, started the dancing, and is handing out plates to smash on the floor. The couple at the next table are keeping their heads down.
-facetMidAction: You take a plate.
+facetHigh: You're staying on a farm in Provence, and it's the harvest supper in the barn. The owner has opened last year's wine and the band has started again. Your taxi to the airport comes at five in the morning.
+facetHighAction: You stay up until the taxi comes.
+facetMidTitle: Dancing Bean
+facetMid: The open bar at your friend's farewell has just shut, and the bar starts charging. The DJ's still going strong and the dance floor's full.
+facetMidAction: You buy yourself a drink and head for the dance floor.
 facetLowTitle: Goody Two-Beans
-facetLow: It started as a picnic in the park on the first hot day of the year, and by nine there are forty people, a speaker on a bench, and somebody's gone for more wine. It's a work night, and you'd told yourself you'd leave at eight.
+facetLow: It started as a picnic in the park on the first hot day of the year. Now it's dark, there's a speaker on a bench, and a friend has gone for more wine. It's a work night, and you'd told yourself you'd leave by eight.
 facetLowAction: You say goodnight and head home.
 facetLeastTitle: Ned Beanders
-facetLeast: Your friends have flown you to Munich for Oktoberfest for your thirtieth, and the ten of you are on a bench in one of the huge beer tents. Every twenty minutes the band plays the drinking song and the whole tent stands on the benches to drink. It's eleven in the morning.
-facetLeastAction: You order a coffee.
-question: You've been lent a castle for one Saturday night, no questions asked. What happens there?
-answerMost: a party that's still going when the owners get back
-answerHigh: a masked ball, with a band and a free bar
-answerMid: a long dinner in the great hall
-answerLow: a few friends, a fire, and board games
-answerLeast: a look at the paintings, and an early night
-rorschachMost: a champagne spray
-rorschachHigh: a raver
-rorschachMid: a bonfire
-rorschachLow: an upturned broom
-rorschachLeast: a hair shirt
+facetLeast: A friend who works at a wine bar has stayed behind after closing to open a very expensive bottle to share, on the house. The chairs are up on the tables and they're pulling the cork.
+facetLeastAction: You'd prefer a glass of water.
+question: It's the last night of a week in Greece with friends, and your flight home is at noon. The beach bar below the hotel has a DJ on tonight. You...
+answerMost: skip bed and go to the airport from the beach
+answerHigh: dance until the DJ packs up, then swim in the sea
+answerMid: go down for a couple of cocktails at sunset
+answerLow: have dinner at the hotel with one glass of wine
+answerLeast: pack, and be asleep by ten
+rorschachMost: burning furniture
+rorschachHigh: a mosh pit
+rorschachMid: spraying champagne
+rorschachLow: robes
+rorschachLeast: a sacred plant
 ---
 
-Peri-Peri Butter Beans are the Bean Zodiac's most bacchanalian. By midnight they've pushed the tables back, found the good bottle and got the waiters dancing. Some weekends run on into the following Wednesday. Leaving at a sensible hour is something they've only heard about.
+Peri-Peri Butter Beans are the Bean Zodiac's most hard-partying. By midnight they've pushed the tables back, found the good bottle and got the waiters dancing. Some weekends run on into the following Wednesday. Leaving at a sensible hour is something they've only heard about.

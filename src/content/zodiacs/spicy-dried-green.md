@@ -1,50 +1,49 @@
 ---
-# TODO: check all
 slug: spicy-dried-green
-lastUpdated: 
+lastUpdated: 2026-12-13
 bean: green
 flavour: spicy
 form: dried
 trait: electric
-excess: jangling
+excess: overcharged
 inverse: flat
 quote: Energy cannot be beaned — it can only be transformed.
-creature: eel
+creature: electric eel
 dish: Gan bian si ji dou - dry-fried green beans with chilli and ya cai.
 friendlyBeans: [fava, pinto]
 friendlyForm: fried
 seasonalFortune: "A season of dry-fried heat and standing current; the vine crackles long after the cutting."
-fortuneMost: Someone who never stops will wear everyone else out.
-fortuneHigh: An eel puts out enough charge to stun a horse.
-fortuneMid: Being excited looks good on anyone.
+fortuneMost: If you never stop you'll never recharge.
+fortuneHigh: Get excited! Get everyone else excited!
+fortuneMid: The electric eel puts out enough charge to stun a horse.
 fortuneLow: Sit still a minute.
-fortuneLeast: A dried bean sits on the shelf for years and loses nothing.
+fortuneLeast: Don't be too quick with your "yes".
 facetMostTitle: Shake, Rattle and Bean
-facetMost: It's long past midnight, and you've spent the whole evening planning the coffee cart you've decided to start. Your partner, lying beside you in the dark, has a job interview first thing and has asked you more than once to go to sleep. You've just thought of the perfect name for the cart.
-facetMostAction: You switch the lamp on to tell them.
+facetMost: Your friend's baby has finally fallen asleep on her after an hour of crying, and she mouths at you to keep quiet. You've just had a call to say you got the flat you wanted.
+facetMostAction: You tell her about the flat there and then.
 facetHighTitle: Electric Avenbean
-facetHigh: Your friend's band is playing its first proper gig, in a basement venue on a weeknight. The small crowd is standing at the back with their arms folded, nobody has moved since the band started, and your friend keeps glancing at the empty floor in front of the stage.
-facetHighAction: You go right up to the front and start dancing on your own.
+facetHigh: It's your graduation, two hours into the ceremony. The hall is clapping politely for each name, and everyone ahead of you has walked across the stage, shaken hands and walked off.
+facetHighAction: You do a little dance on your way across the stage.
 facetMidTitle: Bean to the System
-facetMid: A friend's uncle has bought the old cinema in town, and he's letting the two of you look round before the builders start. The seats have been ripped out, but up in the projection room the old projector is still there, with film reels stacked against the wall. He says he has no idea what to do with the place yet.
-facetMidAction: You ask him if you could put on one film night in there first.
+facetMid: You're driving your dad home from the airport, three hours of motorway in the rain. He's tired, the radio's on low, and neither of you has said much since you stopped for petrol.
+facetMidAction: You put your own music on and sing along.
 facetLowTitle: MTV Beanplugged
-facetLow: For your thirtieth, your friends have been planning a big night — a club, a booth, all of you in costume. They're excited about it, and it would be a great night.
-facetLowAction: You ask them if you could all just go for a long dinner instead.
+facetLow: For your thirtieth, your friends have been planning a big night out — a club, a booth, everyone in costume. They're excited about it.
+facetLowAction: You ask if you could all just go for a nice dinner instead.
 facetLeastTitle: Comfortably Bean
-facetLeast: Your sister has spent a lot on your present — a hot-air balloon ride at dawn, the two of you in the basket. The burner roars over your heads, the field drops away, and the whole valley opens out below. She has her phone pointed at your face, waiting for your reaction.
-facetLeastAction: You give the camera a thumbs up.
-question: Your flight home is delayed until the evening, and the city is a short train ride away. You and a friend have the whole afternoon to kill in the airport. You...
-answerMost: drink coffee after coffee and do laps of the terminal
-answerHigh: talk your friend onto the train into the city
-answerMid: buy a pack of cards and get a game going
-answerLow: get two seats by the gate and read
-answerLeast: stretch out across the chairs and sleep
-rorschachMost: a gremlin
+facetLeast: A friend on the crew of a stadium tour has got you to the side of the stage. The band walks out a few feet from you to sixty thousand screaming people. Your friend asks if you're staying for the encore.
+facetLeastAction: You say you'd rather beat the crowds home.
+question: A friend has hired the outdoor pool for her birthday on the hottest evening of the year. There's music and food, and the lifeguards are staying on until eleven. You...
+answerMost: are still jumping in at eleven, with the lifeguards waiting to lock up
+answerHigh: are first in, fully clothed
+answerMid: get in once a few others have
+answerLow: sit on the edge with your feet in the water
+answerLeast: stay dry and look after the food
+rorschachMost: live wires
 rorschachHigh: a firefly
-rorschachMid: a plug
-rorschachLow: an empty glove
+rorschachMid: a unique device
+rorschachLow: a rubber glove
 rorschachLeast: a pressed leaf
 ---
 
-Sichuan Green Beans are the Bean Zodiac's most electric. A room reorganises around them without discussion, and everyone leaves faster than they arrived. Some evenings the charge has nowhere to go and it jangles. Being restful, low, easy company they cannot manage.
+Sichuan Green Beans are the Bean Zodiac's most electric. A room reorganises around them without discussion, and everyone leaves faster than they arrived. Some evenings the charge has nowhere to go and they can't switch off. Being restful, low, easy company they cannot manage.

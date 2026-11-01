@@ -93,6 +93,12 @@ Then write the five poles as bare dispositions in plain words, with no scenes
 attached yet. Check that `facetLow` and `facetLeast` sit on the same axis rather
 than on a neighbouring virtue.
 
+**Make the axis this bean's, not the trait word's.** The adjective alone pulls every
+entry toward the same five decisions — every judicious-type entry ends up asking for
+more time. Name what the bean's role adds (Cannellini curates, so its judiciousness is
+deciding what to cut) and draw the poles from that. Test each scene: if it would sit
+just as well in another entry with a similar trait word, it isn't using the bean.
+
 ## Step 2 — Read the entry's fortunes and question
 
 **A facet must not share a scenario, image, or wording with any of that entry's
@@ -126,7 +132,10 @@ at the cost of clarity.
 
 For each, name where it happens, what structurally happens, and who else is there.
 State the stakes in a clause: if it comes out "nothing much", throw that scene away
-now rather than after it is written. The flattest failures are the admin of life —
+now rather than after it is written. **Name the kind of cost too** — money, a
+friendship, pride, someone else's welfare, the truth, comfort — and give the five
+facets different kinds. Five scenes that all cost time or awkwardness are one dilemma
+in five rooms. The flattest failures are the admin of life —
 packing a bag, choosing a coffee, hanging a picture, a routine errand.
 
 **The stakes clause is written into the batch file and `plan` refuses the batch
@@ -185,6 +194,11 @@ Fill the 25 rows into the batch file and run `plan` (Part 3) before any prose ex
     Writing a *single* entry, do not go searching the other 359 for setting or
     scenario reuse — that search costs far more than the collisions it prevents, and
     it has swallowed whole sessions. Take the scene from the facet titles and write.
+- **Don't chase sameness across entries.** A reader sees one facet a day out of
+  1,800, so two similar dilemmas in unrelated entries land months apart. Distinctness
+  inside one entry is what they notice. And no similarity tool — one always has a
+  nearest neighbour, so it never reports clean and the rewrites never end. Distinct
+  decisions come from the bean, the title's story and the kind of cost, above.
 
 ### Raise the setting — a pass of its own
 
@@ -196,7 +210,9 @@ looks like somewhere with more in it.
 on the pole — *Off With Their Beans!*, *Zero Dark Beanty*, *Beanlet 2*. That is the
 Queen of Hearts, an analyst certain when everyone else hedges, and the most famous
 ditherer in English. Ask what the story behind the title is actually about, and let
-it hand you a situation. Never restate or explain the title in the line.
+it hand you a situation. Take the story's *decision*, not its scenery — *Thelma &
+Louise* is keep running or give yourself up, not a road trip. Every title is a
+different film, so every title hands you a different choice. Never restate or explain the title in the line.
 
 **Wild is allowed.** A mission to space, a search party after dark, a ship in
 weather, a heist, a crossing — all fine, and better than another kitchen.
@@ -280,10 +296,10 @@ then the act — blunt, and last.
 - **The act is its own sentence, and it stands alone.** Never join it to the setup —
   not with a comma, not with "and", "so" or an em-dash. Not "Your partner has noticed
   you've been in every day this week, and you go again on the way home" but "…every
-  day this week. You go again on the way home." The last sentence has to read
-  correctly with nothing before it, because it is lifted out verbatim into
-  `facet*Action` for the front end to style on its own. A facet that is one sentence
-  has no setup at all.
+  day this week. You go again on the way home." The act has to read
+  correctly with nothing before it, because it lives in its own `facet*Action` field
+  for the front end to style on its own. **The `facet*` field is the setup only — never
+  repeat the act at the end of it.**
 - **Active to the end.** A passive close ("your notice goes in", "the family have
   been messaged") hands the act to nobody and drains the vote.
 - **A not-doing needs a named thing not done.** "You say nothing", "you leave them
@@ -444,7 +460,7 @@ Five lines, each with these underneath, one line each:
 
 - **Setting** — where it happens.
 - **Context** — what is happening, and to whom.
-- **Stakes** — what is at risk, and why it can't be shrugged off.
+- **Stakes** — what is at risk, which kind of cost it is, and why it can't be shrugged off.
 - **Action** — the act the line stops on.
 - **Trait** — how it reaches the pole, and what Accept and Resist each mean.
 
@@ -457,9 +473,8 @@ Revise on feedback, and re-propose only what changed.
 
 ## Step 8 — Write in, lint, and stop editing
 
-Copy each facet's closing sentence verbatim into the matching `facet*Action` field —
-it drifts the moment you edit a facet and forget, so the linter fails on one that no
-longer matches. Only rewritten entries carry it.
+Put each act in its `facet*Action` field and the setup alone in `facet*` — never the
+act in both.
 
 ```
 node scripts/lint-facets.mjs

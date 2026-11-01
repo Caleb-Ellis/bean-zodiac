@@ -15,9 +15,9 @@ friendlyForm: dried
 seasonalFortune: "A season of pancetta and hickory: the tray carries itself as though watched."
 fortuneMost: The road clears wherever the basilisk goes. It always travels alone.
 fortuneHigh: The day tilts toward grace.
-fortuneMid: Spend your full presence on the one yes.
+fortuneMid: Commit yourself to a single "yes".
 fortuneLow: The candle was lit for a guest who won't arrive.
-fortuneLeast: Wear the shirt with the stain, leave the bed unmade.
+fortuneLeast: Wear the shirt with the stain. Leave the bed unmade.
 facetMostTitle: The Bean in Winter
 facetMost: It's a crowded reception, everyone circling and working the room.
 facetMostAction: You stake out a spot by the tall windows and let them come to you.
@@ -25,8 +25,8 @@ facetHighTitle: The Bean Crown
 facetHigh: At a family gathering you're being directed to the kids' table with the plastic chairs.
 facetHighAction: You stay standing.
 facetMidTitle: Long Live the Bean
-facetMid: Walking up to collect the award, you misjudge the step and stumble in front of the seated hall.
-facetMidAction: You straighten, unhurried, and carry on to the stage.
+facetMid: Walking up on stage to collect an award, you misjudge the step and stumble in front of the seated hall.
+facetMidAction: You straighten, unhurried, and carry on.
 facetLowTitle: The Bean and the Pauper
 facetLow: At a gallery opening, you in your good coat, a guest takes you for staff and hands you her empty glass.
 facetLowAction: You take it to the bar without correcting her.

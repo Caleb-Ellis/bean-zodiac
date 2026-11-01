@@ -1,7 +1,6 @@
 ---
-# TODO: check all
 slug: sweet-boiled-kidney
-lastUpdated: 
+lastUpdated: 2026-12-13
 bean: kidney
 flavour: sweet
 form: boiled
@@ -15,36 +14,36 @@ friendlyBeans: [mung, adzuki]
 friendlyForm: dried
 seasonalFortune: "A season of coconut milk and palm sugar — the pot sweetens what the winter made hard."
 fortuneMost: Pity looks down, even when it means well.
-fortuneHigh: The elephant stays by the one that's fallen.
-fortuneMid: Ask how they're doing, then wait for the answer.
-fortuneLow: Not every sad story is yours to carry.
-fortuneLeast: Every family needs one dry eye.
+fortuneHigh: Elephants grieve just as we do.
+fortuneMid: Ask how they're doing. Wait for the answer.
+fortuneLow: The next sad story is not yours to carry.
+fortuneLeast: Dry eyes see straight.
 facetMostTitle: Les Misérabeans
-facetMost: Your friend lost his job when the factory closed last winter, and this is the first job fair he's made himself go to. At the first stand, the woman with the clipboard asks him what he's been doing since.
-facetMostAction: You jump in and tell her what a hard year he's had.
+facetMost: Your friend lost his job when the factory closed last winter, and this is the first job fair he's made himself go to. A woman at the first stand asks him what he's been doing since.
+facetMostAction: You tell her what a hard year he's had.
 facetHighTitle: Schindler's Bean
-facetHigh: The band you came to the festival for are about to go on when you find a teenage girl crying behind the food stalls. She's lost her friends and her phone is dead. You walk her to the welfare tent, where the steward says finding them could take all night, and that she'll be fine there with him.
+facetHigh: The band you came to the festival for are about to come on. You've walked a crying teenage girl who can't find her friends to the welfare tent, and the steward says she'll be fine with him.
 facetHighAction: You stay and wait with her.
 facetMidTitle: Kind Beans and Coronets
-facetMid: At the salon, the trainee has cut your hair a lot shorter than you asked, and she has gone white. The owner is on her way over to see how it's looking.
-facetMidAction: You tell the owner you asked for it that short.
+facetMid: Your neighbour's husband died in the spring, and she's deadheading the roses in her front garden when you get home from work. You've got friends coming for dinner in an hour.
+facetMidAction: You stop to talk to her.
 facetLowTitle: Hard-Beaned Hannah
-facetLow: Three in the morning at the police station, and your brother is being handed back his belt and phone in a plastic bag. Out on the steps he starts telling you what's been going on with him lately. You drove across town to collect him and you're at work in a few hours.
-facetLowAction: You tell him to get in the car.
+facetLow: You collect your brother from the police station at three in the morning, his belt and phone in a plastic bag. On the steps, he starts telling you what's been going on with him. You've got work in a few hours.
+facetLowAction: You tell him you can't wait to hear all about it after work.
 facetLeastTitle: Bean of Stone
-facetLeast: The woman you used to share a flat with rings you. Her landlord has put her out, she's been sleeping in her car, and she asks if she can have your sofa until she finds somewhere. You've only just got a place of your own.
+facetLeast: Your old flatmate has been sleeping in her car since her landlord put her out. She rings to ask if she can have your sofa until she finds somewhere. You two aren't very close, and you've only just moved in to a new place.
 facetLeastAction: You say no.
-question: You've agreed to referee an under-tens football match, and one team is losing heavily. After another goal goes in, their goalkeeper is crying between the posts. You...
-answerMost: ask his coach to take him off for his own sake
-answerHigh: kneel down beside him and wait until he's ready to carry on
-answerMid: give him a thumbs-up before the restart
-answerLow: restart the game straight away
-answerLeast: tell him to dry his eyes and get back in goal
+question: You've trained for months for a sponsored marathon walk. Halfway through, a woman you've been chatting to says her blisters are bleeding through her socks, but she'll be fine. You...
+answerMost: flag down a marshal to take her off the route
+answerHigh: walk the rest of the way at her pace
+answerMid: give her your bandaids
+answerLow: tell her to get them seen at the next first-aid tent
+answerLeast: say you'll see her at the finish
 rorschachMost: a weeping willow
-rorschachHigh: a nurse
-rorschachMid: a tent
-rorschachLow: a molar
-rorschachLeast: an anvil
+rorschachHigh: a warm embrace
+rorschachMid: dense foliage
+rorschachLow: root vegetables
+rorschachLeast: a spider's fangs
 ---
 
 Candied Kidney Beans are the Bean Zodiac's most compassionate. They can sit with the worst version of somebody's news and never need it made lighter. Sometimes the sympathy arrives so thickly the person feels diminished. Being hard about it, once, is not in them.

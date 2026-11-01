@@ -1,7 +1,6 @@
 ---
-# TODO: check all
 slug: bitter-boiled-cannellini
-lastUpdated: 
+lastUpdated: 2026-12-13
 bean: cannellini
 flavour: bitter
 form: boiled
@@ -15,36 +14,36 @@ friendlyBeans: [navy, edamame]
 friendlyForm: dried
 seasonalFortune: "A season of rosemary and bitter chicory — the pot decides late, and decides once."
 fortuneMost: An eagle owl waits all night for one certain kill.
-fortuneHigh: Take the night on it.
-fortuneMid: Nobody minds being told you'll think about it.
-fortuneLow: Decide the small ones on the spot.
-fortuneLeast: The one who jumps first usually gets the good seat.
+fortuneHigh: Take a night to think about it.
+fortuneMid: Let it stew for a bit first.
+fortuneLow: Make the small decisions on the spot – don't deliberate.
+fortuneLeast: Fortune favours the bold.
 facetMostTitle: Waiting for Beandot
-facetMost: Two places have come up for the same term and you have to accept one by five — the one that gets you qualified in a year, and the one you actually want to do. You've had three weeks.
-facetMostAction: You ring both and ask for another week.
+facetMost: You've been to see the same rescue dog every weekend for a month, deciding whether to adopt him. The shelter calls to say another family wants him.
+facetMostAction: You ask for one more weekend.
 facetHighTitle: 12 Angry Beans
-facetHigh: You are one of three on the hardship panel and there's enough left for one of two applications — a woman with an eviction date, and a man whose meter has run out with two children. The other two have split, and the money goes today.
-facetHighAction: You give it to the woman with the eviction date.
+facetHigh: On jury duty, the other eleven jurors want to vote guilty and be home for lunch. You think they're probably right.
+facetHighAction: You ask to go through the evidence once more first.
 facetMidTitle: To Kill a Beaningbird
-facetMid: The dentist says the tooth can have a filling today for eighty pounds or a crown in three weeks for four hundred, and that either is perfectly defensible. There are people in after you.
-facetMidAction: You ask him what happens if you leave it a year.
+facetMid: Your speech for your brother's wedding runs twice as long as the planner has allowed. The funniest story in it is a bit tangential to the couple.
+facetMidAction: You cut it out.
 facetLowTitle: Rebel Without a Bean
-facetLow: The bunker tour takes the nine of you through the dormitories, the filtration plant and the room where the list of names was kept. At the end the guide says they are short of volunteer guides, and there is a form on the table that does not say what it involves.
-facetLowAction: You put your name on it there and then.
+facetLow: A friend training as a hairdresser needs a model for their exam next week, and the examiner picks the cut on the day.
+facetLowAction: You say you'll do it.
 facetLeastTitle: Thelma & Beanise
-facetLeast: Your friend has gone in to put five pounds on and you have come in with her, and the man ahead of you is telling the counter about a horse in the four o'clock.
-facetLeastAction: You put fifty on it because you like the name.
-question: You want one of yours to get through. The county trial takes one name from the under-15s you coach, by the end of the week. Three are close — the best player this season, one a year younger, and one who's asked you twice. You...
-answerMost: ask the county for another week and put no name in
-answerHigh: back the younger one, who'll still be playing at twenty
-answerMid: put in the best player this season
-answerLow: pick the one who's asked you twice
-answerLeast: name whoever plays best this weekend
+facetLeast: Your landlord's putting the rent up next month, by a substantial amount. You like the flat and could still afford it if you wanted to stay.
+facetLeastAction: You tell him you're moving out.
+question: You've wanted to live abroad for years. A friend in another country calls to offer you their spare room from next month. You...
+answerMost: ask if it'll still be free in the spring
+answerHigh: fly out for a weekend to see the room first
+answerMid: ask for photos and the rent, then decide
+answerLow: say yes, and find a job once you're there
+answerLeast: book a one-way flight before you've hung up
 rorschachMost: sandbags
-rorschachHigh: a brain
+rorschachHigh: two brains
 rorschachMid: a pair of mittens
-rorschachLow: a smashed plate
-rorschachLeast: roadkill
+rorschachLow: one animal chasing another
+rorschachLeast: a car accident
 ---
 
 Infused Cannellini Beans are the Bean Zodiac's most judicious. Ask whether to take the job and you get three questions back, then nothing for two days, then an answer you can't argue with. The weighing can outlast the offer. Flipping a coin and living happily with either side is unimaginable.

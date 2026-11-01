@@ -13,7 +13,7 @@ dish: Taiyaki - caramelised adzuki paste fried in batter.
 friendlyBeans: [chickpea, green]
 friendlyForm: fermented
 seasonalFortune: "A season of taiyaki and hot batter — the fryer is celebrating and everyone is invited."
-fortuneMost: The skylark sings all the way up and has nothing left at the top.
+fortuneMost: Skylarks love to sing. Not everyone loves its song.
 fortuneHigh: Let there be noise!
 fortuneMid: Let's get this party started!
 fortuneLow: Not everything wants a party.
